@@ -1,0 +1,27 @@
+body {
+    font-family: "Oswald", sans-serif;
+    height: 10000px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Sansita Swashed", system-ui;
+}
+
+p {
+    margin: 0;
+}
+
+section {
+    padding-block: 40px;
+}
+
+.title h2 {
+    font-size: 40px;
+}
+
+

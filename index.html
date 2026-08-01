@@ -1,0 +1,1122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kaffa in a special project in html, css and bootstrap"
+    />
+    <meta name="keywords" content="kaffa, Kaffa, cafe, Cafe, CAFA" />
+    <meta name="author" content="Hamdy Ashraf" />
+    <title>Kaffa</title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/fonts.css" />
+    <link rel="stylesheet" href="./css/bootstrap.css" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/keyframes.css" />
+    <link rel="stylesheet" href="./css/index.responsive.css" />
+    <!-- <link rel="icon" type="images/x-icon" href="./kaffa_images/icon.png"> -->
+  </head>
+  <body>
+    <header class="position-relative">
+      <nav class="navbar navbar-expand-lg position-absolute w-100">
+        <div class="container py-3">
+          <img src="./kaffa_images/logo.png" class="img-fluid" />
+          <button
+            class="navbar-toggler border border-1 border-success d-flex flex-column justify-content-evenly d-lg-none"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul
+              class="navbar-nav ms-auto mb-2 mb-lg-0 column-gap-3 fs-4 fw-lighter"
+            >
+              <li class="nav-item">
+                <a
+                  class="nav-link text-light border border-0 rounded-3 overflow-hidden active"
+                  aria-current="page"
+                  href="#"
+                  ><span class="text">Home</span> <span class="shape"></span
+                ></a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text-light border border-0 rounded-3 overflow-hidden"
+                  href="#About"
+                  ><span class="text">About</span> <span class="shape"></span
+                ></a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text-light border border-0 rounded-3 overflow-hidden"
+                  href="#Services"
+                  ><span class="text">Services</span> <span class="shape"></span
+                ></a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text-light border border-0 rounded-3 overflow-hidden"
+                  href="#Menu"
+                  ><span class="text">Menu</span> <span class="shape"></span
+                ></a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text-light border border-0 rounded-3 overflow-hidden"
+                  href="#Beans_Coffee"
+                  ><span class="text">Beans Coffee</span>
+                  <span class="shape"></span
+                ></a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text-light border border-0 rounded-3 overflow-hidden"
+                  href="#Book"
+                  ><span class="text">Book</span> <span class="shape"></span
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <div
+        id="carouselExampleCaptions"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="3"
+            aria-label="Slide 2"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item vh-100 active">
+            <div
+              class="container h-100 position-relative d-flex justify-content-start align-items-center"
+            >
+              <div class="carousel-caption text-start w-100 w-lg-75">
+                <h2 class="text-success display-3 fw-light">
+                  Elite Coffee Brands
+                </h2>
+                <p class="fw-lighter my-4">
+                  Coffee Shop is the place where you can get flavorful coffee
+                  strains from global elite brands and roasters at very
+                  affordable price. Lorem ipsum dolor sit amet elit. Non,
+                  explicabo et sit amet.
+                </p>
+                <div class="buttons">
+                  <a
+                    href="#Book"
+                    class="btn fs-5 border border-success text-success me-2"
+                    ><span>Book a table</span></a
+                  >
+                  <a
+                    href="#About"
+                    class="btn fs-5 border border-success text-success"
+                    ><span>About</span></a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item vh-100">
+            <div
+              class="container h-100 position-relative d-flex justify-content-start align-items-center"
+            >
+              <div class="carousel-caption text-start w-100 w-lg-75">
+                <h2 class="text-success display-3 fw-light">
+                  Hot and tasty coffee
+                </h2>
+                <p class="fw-lighter my-4">
+                  Coffee Shop is the place where you can get flavorful coffee
+                  strains from global elite brands and roasters at very
+                  affordable price. Lorem ipsum dolor sit amet elit. Non,
+                  explicabo et sit amet.
+                </p>
+                <div class="buttons">
+                  <a
+                    href="#Book"
+                    class="btn fs-5 border border-success text-success me-2"
+                    ><span>Book a table</span></a
+                  >
+                  <a
+                    href="#About"
+                    class="btn fs-5 border border-success text-success"
+                    ><span>About</span></a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item vh-100">
+            <div
+              class="container h-100 position-relative d-flex justify-content-start align-items-center"
+            >
+              <div class="carousel-caption text-start w-100 w-lg-75">
+                <h2 class="text-success display-3 fw-light">
+                  Dedicated coffee fans
+                </h2>
+                <p class="fw-lighter my-4">
+                  Coffee Shop is the place where you can get flavorful coffee
+                  strains from global elite brands and roasters at very
+                  affordable price. Lorem ipsum dolor sit amet elit. Non,
+                  explicabo et sit amet.
+                </p>
+                <div class="buttons">
+                  <a
+                    href="#Book"
+                    class="btn fs-5 border border-success text-success me-2"
+                    ><span>Book a table</span></a
+                  >
+                  <a
+                    href="#About"
+                    class="btn fs-5 border border-success text-success"
+                    ><span>About</span></a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item vh-100">
+            <div
+              class="container h-100 position-relative d-flex justify-content-start align-items-center"
+            >
+              <div class="carousel-caption text-start w-100 w-lg-75">
+                <h2 class="text-success display-3 fw-light">
+                  Celebrate coffee brands
+                </h2>
+                <p class="fw-lighter my-4">
+                  Coffee Shop is the place where you can get flavorful coffee
+                  strains from global elite brands and roasters at very
+                  affordable price. Lorem ipsum dolor sit amet elit. Non,
+                  explicabo et sit amet.
+                </p>
+                <div class="buttons">
+                  <a
+                    href="#Book"
+                    class="btn fs-5 border border-success text-success me-2"
+                    ><span>Book a table</span></a
+                  >
+                  <a
+                    href="#About"
+                    class="btn fs-5 border border-success text-success"
+                    ><span>About</span></a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="About">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 box">
+            <div class="item d-flex flex-column">
+              <p>BEST FOR YOU</p>
+              <h2 class="display-5 mt-2 mb-4">Who We Are</h2>
+              <p class="mb-3">
+                We make the delicious coffee for the coffee lovers. We are a
+                team of dedicated coffee fans who celebrate exceptional coffee
+                brands and roasters. Lorem ipsum feugiat.
+              </p>
+              <button
+                class="btn1 btn border border-1 border-light text-light fs-5 position-relative"
+              >
+                <span class="position-relative z-2">Lern More</span>
+              </button>
+            </div>
+          </div>
+          <div class="col-lg-8 test">
+            <div class="item mt-4 mt-lg-0">
+              <div class="row">
+                <div class="col-md-4 col-sm-6 mb-4 mb-lg-0 box">
+                  <div class="item">
+                    <div class="s-card position-relative">
+                      <div class="front position-absolute"></div>
+                      <div class="back">
+                        <div class="image">
+                          <img
+                            src="./kaffa_images/about_back_01.jpg"
+                            class="img-fluid"
+                            alt=""
+                          />
+                        </div>
+                        <div
+                          class="text text1 text-center px-2 py-3 fw-lighter"
+                        >
+                          <h3>People</h3>
+                          <p class="mb-3">
+                            By creating an inclusive working environment, and
+                            investing in our local communities, we're supporting
+                            the people at the heart of our business.
+                          </p>
+                          <button
+                            class="btn border rounded-4 border-1 border-light"
+                          >
+                            Explore <i class="fa-solid fa-angles-right"></i>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4 mb-lg-0 box">
+                  <div class="item">
+                    <div class="s-card position-relative">
+                      <div class="front position-absolute"></div>
+                      <div class="back">
+                        <div class="image">
+                          <img
+                            src="./kaffa_images/about_back_02.jpg"
+                            class="img-fluid"
+                          />
+                        </div>
+                        <div
+                          class="text text2 text-center px-2 py-3 fw-lighter"
+                        >
+                          <h3>Coffee</h3>
+                          <p class="mb-3">
+                            To continue making coffee the world loves, we're
+                            investing in a sustainable coffee supply and
+                            supporting the communities behind our coffee.
+                          </p>
+                          <button
+                            class="btn border rounded-4 border-1 border-light"
+                          >
+                            Explore <i class="fa-solid fa-angles-right"></i>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4 col-sm-12 mb-4 mb-lg-0 box">
+                  <div class="item">
+                    <div class="s-card position-relative">
+                      <div class="front position-absolute"></div>
+                      <div class="back">
+                        <div class="image">
+                          <img
+                            src="./kaffa_images/about_back_03.jpg"
+                            class="img-fluid"
+                            alt=""
+                          />
+                        </div>
+                        <div
+                          class="text text3 text-center px-2 py-3 fw-lighter"
+                        >
+                          <h3>Planet</h3>
+                          <p class="mb-3">
+                            To keep inspiring the world to love great coffee, we
+                            must respect the planet and ensure we reduce our
+                            environmental footprint, at every step.
+                          </p>
+                          <button
+                            class="btn border rounded-4 border-1 border-light"
+                          >
+                            Explore <i class="fa-solid fa-angles-right"></i>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="Services">
+      <div class="container position-relative text-light">
+        <div class="title text-center mb-4">
+          <h2 class="h1">Services</h2>
+          <img src="./kaffa_images/header_img.png" alt="" />
+        </div>
+        <div class="row">
+          <div class="col-lg-4">
+            <div class="item d-flex flex-column row-gap-5">
+              <div class="row">
+                <div class="col-2">
+                  <i class="fas fa-leaf fs-1 text-success"></i>
+                </div>
+                <div class="col-10">
+                  <h5 class="mb-3 fs-3">Pure Grades</h5>
+                  <p class="fw-lighter">
+                    Maecenas dapibus mattis eros, at fermentum sapien malesuada
+                    sit amet. Quisque in sollicitudin eros.
+                  </p>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-2">
+                  <i class="fas fa-seedling fs-1 text-success"></i>
+                </div>
+                <div class="col-10">
+                  <h5 class="mb-3 fs-3">Wide Assortment</h5>
+                  <p class="fw-lighter">
+                    Cras ut nisl ac sapien interdum scelerisque sed in elit
+                    rutrum in massa sed congue eget turpis ligula.
+                  </p>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-2">
+                  <i class="fas fa-cloud-sun-rain fs-1 text-success"></i>
+                </div>
+                <div class="col-10">
+                  <h5 class="mb-3 fs-3">Proper Roasting</h5>
+                  <p class="fw-lighter">
+                    Proin non vulputate diam, ut varius orci. Lorem ipsum dolor
+                    sit amet, consectetur adipiscing elit.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="item">
+              <div class="image">
+                <img
+                  src="./kaffa_images/services-front.png"
+                  class="img-fluid my-5"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="item d-flex flex-column row-gap-5">
+              <div class="row flex-lg-row-reverse text-lg-end content d-flex">
+                <div class="col-2">
+                  <i class="fas fa-certificate fs-1 text-success"></i>
+                </div>
+                <div class="col-10 text">
+                  <h5 class="mb-3 fs-3">High Quality</h5>
+                  <p class="fw-lighter">
+                    Maecenas dapibus mattis eros, at fermentum sapien malesuada
+                    sit amet. Quisque in sollicitudin eros.
+                  </p>
+                </div>
+              </div>
+              <div class="row flex-lg-row-reverse text-lg-end content d-flex">
+                <div class="col-2">
+                  <i class="fas fa-fan fs-1 text-success"></i>
+                </div>
+                <div class="col-10 text">
+                  <h5 class="mb-3 fs-3">Excellent Grinding</h5>
+                  <p class="fw-lighter">
+                    Maecenas dapibus mattis eros, at fermentum sapien malesuada
+                    sit amet. Quisque in sollicitudin eros.
+                  </p>
+                </div>
+              </div>
+              <div class="row flex-lg-row-reverse text-lg-end content d-flex">
+                <div class="col-2">
+                  <i class="fas fa-coffee fs-1 text-success"></i>
+                </div>
+                <div class="col-10 text">
+                  <h5 class="mb-3 fs-3">Awesome Aroma</h5>
+                  <p class="fw-lighter">
+                    Maecenas dapibus mattis eros, at fermentum sapien malesuada
+                    sit amet. Quisque in sollicitudin eros.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="Menu">
+      <div class="container">
+        <div class="title text-center mb-4 text-light">
+          <h2 class="h1">Menu</h2>
+          <img src="./kaffa_images/header_img.png" alt="" />
+        </div>
+        <div class="nav">
+          <ul
+            class="nav nav-pills my-5 column-gap-3 border border-1 rounded-2 border-light"
+            id="pills-tab"
+            role="tablist"
+          >
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link active"
+                id="pills-home-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-home"
+                type="button"
+                role="tab"
+                aria-controls="pills-home"
+                aria-selected="true"
+              >
+                Coffee
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="pills-profile-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-profile"
+                type="button"
+                role="tab"
+                aria-controls="pills-profile"
+                aria-selected="false"
+              >
+                Golden Caramel Range
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="pills-contact-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-contact"
+                type="button"
+                role="tab"
+                aria-controls="pills-contact"
+                aria-selected="false"
+              >
+                Coffee Over Ice
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="pills-coffee-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-coffee"
+                type="button"
+                role="tab"
+                aria-controls="pills-contact"
+                aria-selected="false"
+              >
+                Frostino
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="pills-cap-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-cap"
+                type="button"
+                role="tab"
+                aria-controls="pills-contact"
+                aria-selected="false"
+              >
+                Fruit Coolers
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="pills-contact-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-latte"
+                type="button"
+                role="tab"
+                aria-controls="pills-contact"
+                aria-selected="false"
+              >
+                Hot Chocolate
+              </button>
+            </li>
+          </ul>
+        </div>
+        <div class="tab-content" id="pills-tabContent">
+          <div
+            class="tab-pane fade show active"
+            id="pills-home"
+            role="tabpanel"
+            aria-labelledby="pills-home-tab"
+            tabindex="0"
+          >
+            <div class="content">
+              <div class="row">
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Latte</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-1.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">6.2 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Flat White</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-3.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">7.8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Flat Black</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-4.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">4.5 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Mocha</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-5.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">6.4 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cortado</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-6.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">4.6 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Mocha Cortado</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-8.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">7.2 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Mocha Cortado</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-8.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">7.2 $</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="pills-profile"
+            role="tabpanel"
+            aria-labelledby="pills-profile-tab"
+            tabindex="0"
+          >
+            <div class="content">
+              <div class="row">
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="pills-contact"
+            role="tabpanel"
+            aria-labelledby="pills-contact-tab"
+            tabindex="0"
+          >
+            <div class="content">
+              <div class="row">
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="pills-coffee"
+            role="tabpanel"
+            aria-labelledby="pills-contact-tab"
+            tabindex="0"
+          >
+            <div class="content">
+              <div class="row">
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="pills-cap"
+            role="tabpanel"
+            aria-labelledby="pills-contact-tab"
+            tabindex="0"
+          >
+            <div class="content">
+              <div class="row">
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="pills-latte"
+            role="tabpanel"
+            aria-labelledby="pills-contact-tab"
+            tabindex="0"
+          >
+            <div class="content">
+              <div class="row">
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="item mb-4">
+                    <div class="image">
+                      <h6 class="position-absolute part1 z-1">Cappuccino</h6>
+                      <img
+                        src="./kaffa_images/Menu/Coffee/menu-coffee-2.jpg"
+                        class="img-fluid"
+                        alt=""
+                      />
+                      <span class="position-absolute part2">8 $</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="Coffee">
+      <div class="content text-center position-relative">
+        <h2 class="fw-bolder">How we Prepare our Beans</h2>
+        <h4 class="text-light display-3 fw-bolder mt-4 mb-3">Watch Video</h4>
+        <i
+          class="fa-regular fa-circle-play display-1 text-light"
+          data-bs-toggle="modal"
+          data-bs-target="#exampleModal"
+        ></i>
+      </div>
+
+      <!-- Modal -->
+      <div
+        class="modal fade"
+        id="exampleModal"
+        tabindex="-1"
+        aria-labelledby="exampleModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <video src="./video/Beans_video.mp4" controls></video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="Contact">
+      <div class="container">
+        <div class="title text-center mb-4 text-light">
+          <h2 class="h1">Book Now</h2>
+          <img src="./kaffa_images/header_img.png" alt="" />
+        </div>
+        <div class="content">
+            <div class="row">
+                <div class="col-lg-6 part1">
+                    <div class="item">
+                    </div>
+                </div>
+                <div class="col-lg-6 part2 p-5">
+                    <div class="item w-100 h-100">
+                        <form>
+                            <div class="box d-flex flex-column row-gap-4">
+                                <h3 class=" h2 text-center text-light mb-4">Booking a Table</h3>
+                                <input type="text" class="form-control" placeholder="Name *">
+                                <input type="text" class="form-control" placeholder="Phone *">
+                                <input type="number" class="form-control" placeholder="How many People *">
+                                <input type="datetime-local" class="form-control">
+                                <textarea class="form-control" placeholder="Message" rows="8"></textarea>
+                                <button class="btn border border-0 rounded-2 text-light bg-dark"><span class="position-relative z-1">Book Now</span></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+        <p class="text-center text-light py-2 fw-lighter">&copy; 2026 <span class="fw-bold">Hamdy Ashraf</span>, TSC. | All Rights Reserved .</p>
+    </footer>
+    <script src="./js/bootstrap.js"></script>
+  </body>
+</html>

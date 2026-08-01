@@ -1,0 +1,125 @@
+@media (max-width: 1300px) {
+    header nav.navbar .navbar-nav {
+        background-color: #000;
+        text-align: center;
+        row-gap: 10px;
+        border-radius: 10px;
+    }
+
+    header nav ul {
+        margin-top: 20px;
+    }
+
+    header nav.navbar .navbar-toggler {
+        width: 50px;
+        height: 40px;
+        outline: none;
+    }
+    
+    header nav.navbar .navbar-toggler:focus {
+        transition-duration: 1s;
+        background-color: #fff;
+        box-shadow: none;
+    }
+
+    header nav.navbar .navbar-toggler span {
+        width: 100%;
+        height: 3px;
+        background-color: #198754;
+        display: block;
+    }
+
+    header .carousel-inner .carousel-item.active .carousel-caption p {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    #About .container .row .test .box .s-card {
+        max-width: 280px;
+        margin: auto;
+    }
+
+    #Services p {
+        color: #c2c2c2;
+        font-size: 16px;
+    }
+
+    #Services .image img {
+        width: 70%;
+        display: block;
+        margin: auto;
+    }
+
+    #Menu ul {
+        width: max-content;
+    }
+
+    #Menu .image {
+        width: 280px;
+        margin: auto;
+    }
+
+    #Coffee h2 {
+        font-size: 25px;
+    }
+
+    #Coffee .modal-content {
+        width: 280px;
+    }
+
+    #Contact .part2 form {
+        /* width: 280px; */
+        margin: auto;
+    }
+}
+
+@media (min-width: 371px)and (max-width: 1300px) {}
+
+@media (min-width: 577px)and (max-width: 1300px) {
+    #Menu .image {
+        width: initial;
+    }
+
+    #Coffee h2 {
+        font-size: 40px;
+    }
+
+    #Coffee .modal-content {
+        width: 450px;
+    }
+}
+
+@media (min-width: 769px)and (max-width: 1300px) {
+    header .carousel-inner .carousel-item.active .carousel-caption p {
+        width: 75%;
+        font-size: 20px;
+    }
+
+    header nav.navbar .navbar-toggler {
+        display: none;
+    }
+
+    #Coffee h2 {
+        font-size: 50px;
+    }
+
+    #Coffee .modal-content {
+        width: 600px;
+    }
+}
+
+@media (min-width: 922px)and (max-width: 1300px) {
+    header nav.navbar .navbar-nav {
+        background-color: transparent;
+    }
+
+    header nav ul {
+        margin-top: 0px;
+    }
+
+    #Coffee .modal-content {
+        width: 650px;
+    }
+}
+
+@media (min-width: 1181px)and (max-width: 1300px) {}

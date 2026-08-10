@@ -71,6 +71,10 @@
         /* width: 280px; */
         margin: auto;
     }
+
+    #Contact button {
+        font-size: 16px;
+    }
 }
 
 @media (min-width: 371px)and (max-width: 1300px) {}
@@ -105,6 +109,10 @@
 
     #Coffee .modal-content {
         width: 600px;
+    }
+
+    #Contact button {
+        font-size: 20px;
     }
 }
 

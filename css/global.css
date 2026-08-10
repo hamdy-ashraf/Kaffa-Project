@@ -1,6 +1,5 @@
 body {
     font-family: "Oswald", sans-serif;
-    height: 10000px;
 }
 
 h1,
@@ -22,6 +21,10 @@ section {
 
 .title h2 {
     font-size: 40px;
+}
+
+button {
+    overflow: hidden;
 }
 
 

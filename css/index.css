@@ -109,7 +109,6 @@ header .carousel-inner .carousel-item .carousel-caption {
 }
 
 header .carousel-inner .carousel-item .carousel-caption p {
-    width: 75%;
     font-size: 20px;
     letter-spacing: 1.5px;
 }
@@ -314,7 +313,7 @@ button {
 #Services .image {
     animation-name: kaffa-animation;
     animation-timing-function: ease-in;
-    animation-duration: 1s;
+    animation-duration: 2s;
     animation-iteration-count: infinite;
     animation-direction: alternate;
 }
@@ -324,17 +323,13 @@ button {
     background-image: url("../kaffa_images/leaves_pattern.png");
 }
 
-/* #Menu nav {
-    width: max-content;
-} */
-
-#Menu .content {
-    overflow: auto;
+#Menu ul {
+    margin: auto;
+    width: fit-content;
 }
 
-#Menu .nav {
-    margin: auto;
-    width: max-content;
+.nav-link {
+    transition: initial;
 }
 
 #Menu ul li button {
@@ -469,14 +464,14 @@ button {
     background-image: url("../kaffa_images/Book_black_bg.png");
 }
 
-#Contact .part1{
-    background-image: url("../kaffa_images/girl-27400801.png");
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: contain;
+#Contact .part1 {
+    display: flex;
+    align-items: end;
 }
 
-#Contact {
+#Contact .part1 .item img {
+    max-width: 100%;
+    height: auto;
 }
 
 #Contact .part2 form {

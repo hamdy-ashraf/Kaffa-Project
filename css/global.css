@@ -27,4 +27,8 @@ button {
     overflow: hidden;
 }
 
+button:hover {
+    outline: none;
+}
+
 
